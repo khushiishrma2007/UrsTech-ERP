@@ -1,0 +1,10 @@
+npm install express mongoose dotenv cors 
+helmet 
+bcrypt 
+jsonwebtoken 
+joi 
+nodemailer 
+cookie-parser 
+express-rate-limit 
+morgan 
+uuid
